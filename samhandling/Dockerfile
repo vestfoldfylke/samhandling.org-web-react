@@ -5,7 +5,7 @@ FROM node:13.12.0-alpine
 WORKDIR /src
 
 # add `/app/node_modules/.bin` to $PATH
-ENV PATH /app/node_modules/.bin:$PATH
+ENV PATH /src/node_modules/.bin:$PATH
 
 # install app dependencies
 COPY package.json ./
