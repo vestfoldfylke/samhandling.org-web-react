@@ -6,7 +6,7 @@ import CardMedia from '@mui/material/CardMedia';
 import Typography from '@mui/material/Typography';
 import { makeStyles,  } from "@material-ui/styles";
 import { teamData as data } from '../teamdata/data'
-import { Grid } from '@mui/material';
+import { Grid, Container } from '@mui/material';
 import ExpandMoreIcon from '@material-ui/icons/ExpandMore';
 
 const useStyles = makeStyles(() => ({
@@ -14,7 +14,6 @@ const useStyles = makeStyles(() => ({
         flexGrow: 1,
     },
     style: {
-        marginLeft:"15px",
         textAlign:'left',
         color: 'primary'
     }
@@ -25,10 +24,10 @@ export default function teamCards() {
     // eslint-disable-next-line react-hooks/rules-of-hooks
     const classes = useStyles()
     return(
-    <div>
-        <Grid container spacing={4} marginTop={10} marginBottom={10} justifyContent="center" className={classes.root}>
+    <Container>
+        <Grid container spacing={4} marginTop={10} marginBottom={10} justifyContent="center" alignContent="center" className={classes.root}>
             {data.values.map((elem) => (
-                <Grid item xs={12} sm={6} md={4} xl={3} key={data.id.indexOf(elem)}>
+                <Grid item xs={12} sm={6} md={4} xl={3} key={data.id.indexOf(elem)} >
                     <Card sx={{ maxWidth: 345 }} className = {classes.style}>
                         <CardMedia
                         component="img"
@@ -51,7 +50,7 @@ export default function teamCards() {
                 </Grid>
             ))}
         </Grid>
-    </div>
+    </Container>
     )
 };
     

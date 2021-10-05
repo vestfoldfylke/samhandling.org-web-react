@@ -3,6 +3,7 @@ import NavBar from './components/NavBar.js'
 import Cards from './components/Cards.jsx'
 import Image from './components/Image.jsx'
 import TextContent from './components/TextContent.jsx'
+import Footer from './components/Footer.jsx'
 import { Divider } from '@mui/material';
 
 function App() {
@@ -16,8 +17,11 @@ function App() {
         <TextContent />
         <Divider />
         <Cards />
+        <Divider />
+        <Footer />
       </header>
     </div>
+    
   );
 }
 

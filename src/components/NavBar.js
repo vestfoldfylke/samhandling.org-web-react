@@ -36,7 +36,7 @@ function NavBar() {
     return(
         <AppBar 
         position="fixed"
-        color = "default">
+        className="navbar-style">
           <Toolbar disableGutters={true}>
             <IconButton
               color="inherit"

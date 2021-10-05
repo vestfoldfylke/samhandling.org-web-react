@@ -1,11 +1,14 @@
 .App {
   text-align: center;
+  max-width:100%;
+  overflow-x: hidden;
 }
 
 .image-container {
   display: flex;
   justify-content: center;
   align-items: center;
+
 }
 
 .text-container {
@@ -13,4 +16,19 @@
   justify-items: center;
   align-items: center;
   padding: 5vh;
+}
+
+.footer-style {
+  position: absolute;
+  width: 100% !important;
+  height: 15vh !important ;
+  background: rgb(226, 225, 225);
+}
+
+.center-div {
+  width: 100% !important;
+}
+
+.navbar-style {
+  width: 100% !important;
 }
