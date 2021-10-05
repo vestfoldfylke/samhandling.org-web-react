@@ -1,25 +1,21 @@
-import logo from './logo.svg';
-import './App.css';
+import './App.css'
+import NavBar from './components/NavBar.js'
+import Cards from './components/Cards.jsx'
+import Image from './components/Image.jsx'
+import TextContent from './components/TextContent.jsx'
+import { Divider } from '@mui/material';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <p>
-          test
-          </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+      <header className="App">
+        <NavBar/>
+        <Image />
+        <Divider />
+        <h1>Om Samhandling</h1>
+        <TextContent />
+        <Divider />
+        <Cards />
       </header>
     </div>
   );
