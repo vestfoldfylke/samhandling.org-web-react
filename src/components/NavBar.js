@@ -39,6 +39,7 @@ function NavBar() {
         className="navbar-style">
           <Toolbar disableGutters={true}>
             <IconButton
+              disabled="true"
               color="inherit"
               className = {classes.menuButton}
               edge = "start"
