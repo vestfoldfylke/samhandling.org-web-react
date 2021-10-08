@@ -1,27 +1,38 @@
 import React from "react";
-import { Grid, Box, Container, Typography } from '@mui/material';
+import { Grid, Container, Typography } from '@mui/material';
+import { withStyles } from "@material-ui/core/styles";
 
-import HomeIcon from "@material-ui/icons/Home";
-import GroupIcon from "@material-ui/icons/Group";
-import PersonIcon from "@material-ui/icons/Person";
+import HomeIcon from '@mui/icons-material/Home';
+import ContactMailIcon from '@mui/icons-material/ContactMail';
+
+const WhiteTextTypography = withStyles({
+    root: {
+      color: "#FFFFFF"
+    }
+  })(Typography);
+
+
 
 function Footer() {
     return (
         <div className="footer-style">
             <Container>
-                <Grid  container spacing={4} marginTop={5} justifyContent="center" alignContent="center" sx={{ flexGrow: 1 }}>
-                    <Grid item={4}>
-                        <HomeIcon />
-                        <Typography>Footer</Typography>
-                    </Grid>
-                    <Grid item={4}>
-                        <GroupIcon />
-                        <Typography>Footer</Typography>
-                    </Grid>
-                        <Grid item={4}>
-                        <PersonIcon />
-                        <Typography>Footer</Typography>
-                    </Grid>
+                <Grid  
+                className="grid-items-style" 
+                container spacing={2} 
+                sx={{ flexGrow: 1 }} 
+                xs={12} >
+                    <HomeIcon 
+                    sx={{ display: { xs: 'none', sm: 'block' } }} 
+                    style={ {color: 'white'} } />
+                    <WhiteTextTypography 
+                    paddingLeft={2} 
+                    paddingRight={2}>Vertsfylke er Vestfold og Telemark fylkeskommune </WhiteTextTypography>
+                    <ContactMailIcon 
+                    sx={{ display: { xs: 'none', sm: 'block' } }} 
+                    style={ {color: 'white'} } />
+                    <WhiteTextTypography 
+                    paddingLeft={2}> Kontakt: <a href="mailto:servicedesk@vtfk.no"> servicedesk@vtfk.no </a></WhiteTextTypography>
                 </Grid>
             </Container>
         </div>

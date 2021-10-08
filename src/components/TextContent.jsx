@@ -1,24 +1,53 @@
-import { Container, Typography } from "@mui/material";
+import { Container, Typography, Button } from "@mui/material";
 import React from "react";
 import samhandlingfil from '../downloads/Samhandling-Partner.zip'
+
+import DownloadIcon from '@mui/icons-material/Download';
+import LinkIcon from '@mui/icons-material/Link';
+
 
 function TextContent() {
     return (
     <div className="text-container">
         <Container>
         <Typography>
-            <h4>Klikk <a href="https://teams.microsoft.com/_?tenantId=6040df17-d955-4746-ab23-4ba0356ea022"> her </a>for å komme inn på felles samhandlingsplattform i TEAMS</h4>
+            <h2 className="h2-style">
+                Velkommen til vår fylkeskommunale samarbeidsarena
+            </h2>
         </Typography>
         <Typography>
-            Dersom du mangler tilgang, ta kontakt med IT-funksjonen i egen fylkeskommune. 
+            <h8>På denne siden finner du blant annet informasjon om tilganger, 
+            script og dokumentasjon på oppsett som er nødvendig for å ta i bruk 
+            samarbeidsarenaen som er etablert i Microsoft Teams. 
             <br/>
             <br/>
-            Hvis du ikke er ansatt i en fylkeskommune må tilgang bestilles via servicedesken i Vestfold og Telemark fylkeskommune. <a href="mailto:servicedesk@vtfk.no"> servicedesk@vtfk.no </a>
+            Herfra kan du klikke deg videre til Microsoft Teams. 
+            <br/>
+            <div className="button-style">
+                <Button variant="contained" 
+                href="https://teams.microsoft.com/_?tenantId=6040df17-d955-4746-ab23-4ba0356ea022"
+                >
+                <LinkIcon/> 
+                Link til Teams 
+                </Button>
+            </div>
+            <br/>
+            Mangler du tilgang? Da kan du kontakte IT-funksjonen i din i egen fylkeskommune.
             <br/>
             <br/>
-            Script og dokumentasjon for førstegangs oppsett finner du <a href={samhandlingfil} download> her</a>.
-            IT-funksjonen i hver enkelt fylkeskommune står for oppsettet i samarbeid med Vestfold og Telemark fylkeskommune.
-        </Typography>
+            Last ned script og dokumentasjon for førstegangsoppsett. 
+            Det er IT-funksjonen i hver enkelt fylkeskommune som står for oppsettet i samarbeid med Vestfold og Telemark fylkeskommune.  
+            Oppsettet gjør det mulig for hver enkelt fylkeskommune å selv administrere hvem som gis tilgang til 
+            Teamene som ligger på vår felles samarbeidsarena.
+            For å laste ned script og dokumentasjon trykker du på knappen nedenfor.
+            </h8>
+            </Typography>
+            <div className="button-style"> 
+                <Button variant="contained" href={samhandlingfil} download>
+                    <DownloadIcon/>
+                    Last ned fil
+                    </Button>
+            </div>
         </Container>
     </div>
     )

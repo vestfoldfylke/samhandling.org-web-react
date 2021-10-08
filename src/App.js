@@ -13,12 +13,10 @@ function App() {
         <NavBar/>
         <Image />
         <Divider />
-        <h2>Inngangsportal for fylkeskommunal samarbeidsarena</h2>
         <TextContent />
-        <Divider />
+        <Footer />
         {/*<Cards />
         <Divider />
-        <Footer />
         */}
       </header>
     </div>

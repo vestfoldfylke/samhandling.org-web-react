@@ -16,13 +16,21 @@
   justify-items: center;
   align-items: center;
   padding: 5vh;
+  margin-bottom: 5vh;
 }
 
 .footer-style {
-  position: absolute;
+  position:relative;
+  bottom: 0;
+  padding-top: 1vh;
   width: 100% !important;
   height: 15vh !important ;
-  background: rgb(226, 225, 225);
+  background: rgb(73, 140, 240);
+}
+
+.grid-items-style {
+  justify-content: center; 
+  padding-top:8vh;
 }
 
 .center-div {
@@ -31,4 +39,43 @@
 
 .navbar-style {
   width: 100% !important;
+}
+
+.button-style {
+  padding: 2vh;
+}
+
+@media (min-height: 1366px) {
+  .footer-style{
+    position: absolute;
+  }
+}
+
+@media (max-width: 656px) {
+  .image-container{
+    display: none;
+  }
+  .h2-style {
+    margin-top: 10vh; /* Ikke i bruk */
+  }
+  .footer-style {
+    position:relative;
+    min-height:10%;
+    height:auto !important;
+    height:100%; 
+  }
+  .grid-items-style {
+    padding-top:4vh;
+    padding-bottom: 4vh;
+    padding-left: 1vh;
+    padding-right: 1vh;
+  }
+}
+@media (max-width: 400px) {
+  .footer-style{
+    position: relative;
+    min-height:10%;
+    height:auto !important;
+    height:100%; 
+  }
 }
