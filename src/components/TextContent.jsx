@@ -46,7 +46,7 @@ function TextContent() {
                 <Button variant="contained" href={samhandlingfil} download>
                     <DownloadIcon/>
                     Last ned fil
-                    </Button>
+                </Button>
             </div>
         </Container>
     </div>

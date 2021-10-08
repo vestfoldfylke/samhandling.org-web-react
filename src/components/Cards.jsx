@@ -30,10 +30,23 @@ export default function teamCards() {
     const classes = useStyles()
     return(
     <Container>
-        <Grid container spacing={4} marginTop={10} marginBottom={10} justifyContent="center" alignContent="center" className={classes.root}>
+        <Grid 
+        container spacing={4} 
+        marginTop={10} 
+        marginBottom={10} 
+        justifyContent="center" 
+        alignContent="center" 
+        className={classes.root}>
             {data.values.map((elem) => (
-                <Grid item xs={12} sm={6} md={4} xl={3} key={data.id.indexOf(elem)}>
-                    <Card sx={{ maxWidth: 345 }} className = {classes.style} >
+                <Grid 
+                item xs={12} 
+                sm={6} 
+                md={4} 
+                xl={3} 
+                key={data.id.indexOf(elem)}>
+                    <Card 
+                    sx={{ maxWidth: 345 }} 
+                    className = {classes.style} >
                         <CardMedia
                         component="img"
                         alt="placeholdeIMG"
@@ -41,10 +54,16 @@ export default function teamCards() {
                         >
                         </CardMedia>
                         <CardContent>
-                        <Typography gutterBottom variant="h5" component="div" justifyItems="left" color="text.primary"> 
+                        <Typography 
+                        gutterBottom variant="h5" 
+                        component="div" 
+                        justifyItems="left" 
+                        color="text.primary"> 
                             { elem.teamnavn }
                         </Typography>
-                        <Typography variant="body2" color="text.secondary" >
+                        <Typography 
+                        variant="body2" 
+                        color="text.secondary" >
                             { elem.teaminfo }
                         </Typography>
                         <Typography>
@@ -52,7 +71,9 @@ export default function teamCards() {
                         </Typography>
                         </CardContent>
                         <CardActions>
-                            <Button variant="outlined" size="small">
+                            <Button v
+                            ariant="outlined" 
+                            size="small">
                                 <Modal>
                                     
                                 </Modal>
