@@ -1,4 +1,4 @@
-import { Container, Typography, Button } from "@mui/material";
+import { Container, Typography, Button, Box } from "@mui/material";
 import React from "react";
 import samhandlingfil from '../downloads/Samhandling-Partner.zip'
 
@@ -16,13 +16,17 @@ function TextContent() {
             </h2>
         </Typography>
         <Typography>
-            <h8>På denne siden finner du blant annet informasjon om tilganger, 
-            script og dokumentasjon på oppsett som er nødvendig for å ta i bruk 
-            samarbeidsarenaen som er etablert i Microsoft Teams. 
+            <div className="center-textbox">
+                <div className="text-box-container">
+                    På denne siden finner du blant annet informasjon om tilganger, 
+                    script og dokumentasjon på oppsett som er nødvendig for å ta i bruk 
+                    samarbeidsarenaen som er etablert i Microsoft Teams. 
+                    <br/>
+                </div>
+            </div>
             <br/>
-            <br/>
-            Herfra kan du klikke deg videre til Microsoft Teams. 
-            <br/>
+                    Herfra kan du klikke deg videre til Microsoft Teams. 
+                    <br/>
             <div className="button-style">
                 <Button variant="contained" 
                 href="https://teams.microsoft.com/_?tenantId=6040df17-d955-4746-ab23-4ba0356ea022"
@@ -32,15 +36,25 @@ function TextContent() {
                 </Button>
             </div>
             <br/>
-            Mangler du tilgang? Da kan du kontakte IT-funksjonen i din i egen fylkeskommune.
+            <div className="center-textbox">
+                <div className="text-box-container">
+                Mangler du tilgang? Da kan du kontakte IT-funksjonen i din i egen fylkeskommune.
+                </div>
+            </div>
             <br/>
             <br/>
-            Last ned script og dokumentasjon for førstegangsoppsett. 
-            Det er IT-funksjonen i hver enkelt fylkeskommune som står for oppsettet i samarbeid med Vestfold og Telemark fylkeskommune.  
-            Oppsettet gjør det mulig for hver enkelt fylkeskommune å selv administrere hvem som gis tilgang til 
-            Teamene som ligger på vår felles samarbeidsarena.
-            For å laste ned script og dokumentasjon trykker du på knappen nedenfor.
-            </h8>
+            <Typography>
+                <h4>For IT-funksjonen i fylkeskommunen</h4>
+            </Typography>
+            <div className="center-textbox">
+                <div className="text-box-container">
+                    Last ned script og dokumentasjon for førstegangsoppsett. 
+                    Det er IT-funksjonen i hver enkelt fylkeskommune som står for oppsettet i samarbeid med Vestfold og Telemark fylkeskommune.  
+                    Oppsettet gjør det mulig for hver enkelt fylkeskommune å selv administrere hvem som gis tilgang til 
+                    teamene som ligger på vår felles samarbeidsarena.
+                    For å laste ned script og dokumentasjon trykker du på knappen nedenfor.
+                </div>
+            </div>
             </Typography>
             <div className="button-style"> 
                 <Button variant="contained" href={samhandlingfil} download>

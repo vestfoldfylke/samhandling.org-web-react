@@ -47,7 +47,7 @@ function NavBar() {
               onClick={handleMenu}
             >
 
-            <MenuIcon />
+            {/*<MenuIcon />*/}
             </IconButton>
             <Menu
                 id="menu-appbar"

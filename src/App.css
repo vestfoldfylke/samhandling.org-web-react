@@ -45,6 +45,16 @@
   padding: 2vh;
 }
 
+.text-box-container{
+  width: 70vh;
+  display: flex;
+  text-align: left;
+}
+.center-textbox{
+  display: flex;
+  justify-content: center;
+}
+
 @media (min-height: 1366px) {
   .footer-style{
     position: absolute;

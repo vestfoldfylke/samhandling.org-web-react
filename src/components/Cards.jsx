@@ -50,7 +50,7 @@ export default function teamCards() {
                         <CardMedia
                         component="img"
                         alt="placeholdeIMG"
-                        image= { elem.teambilde }
+                        image = { elem.teambilde }
                         >
                         </CardMedia>
                         <CardContent>
