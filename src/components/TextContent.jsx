@@ -36,12 +36,7 @@ function TextContent() {
                 </Button>
             </div>
             <br/>
-            <div className="center-textbox">
-                <div className="text-box-container">
                 Mangler du tilgang? Da kan du kontakte IT-funksjonen i din i egen fylkeskommune.
-                </div>
-            </div>
-            <br/>
             <br/>
             <Typography>
                 <h4>For IT-funksjonen i fylkeskommunen</h4>
