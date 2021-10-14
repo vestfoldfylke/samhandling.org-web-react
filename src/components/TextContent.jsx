@@ -29,7 +29,7 @@ function TextContent() {
                     <br/>
             <div className="button-style">
                 <Button variant="contained" 
-                href="https://teams.microsoft.com/_?tenantId=6040df17-d955-4746-ab23-4ba0356ea022"
+                href="https://teams.microsoft.com/_?tenantId=6040df17-d955-4746-ab23-4ba0356ea02e#"
                 >
                 <LinkIcon/> 
                 Link til Teams 
