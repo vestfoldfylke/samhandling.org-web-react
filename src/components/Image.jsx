@@ -1,5 +1,5 @@
 import React from "react";
-import samhandling from '../assets/samhandling2.jpg'
+// import samhandling from '../assets/samhandling2.jpg'
 import fylkesvåpen  from '../assets/fylkesvåpen_635x300.png'
 import { Container } from "@mui/material";
 
