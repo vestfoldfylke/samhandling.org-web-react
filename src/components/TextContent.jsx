@@ -40,33 +40,33 @@ function TextContent() {
                 <br/>
                 <Typography>
                     <h4>For IT-funksjonen i fylkeskommunen</h4>
+                    <Typography>
+                        <div className="center-textbox">
+                            <div className="text-box-container">
+                            <p><span style={{color: 'red'}}>MERK: </span>Fra og med 1.1.2023 vil basic auth som blir brukt i dagens løsning avvikles, dette betyr at det må gjøres en jobb i hver enkelt fylkeskommune for å gå over til den nye løsningen.
+                            Dokumentasjon og en illustrativ guide på hvordan dette gjøres kan du se ved å navigere til Vestfold og Telemark fylkeskommune sin github ved å trykke på knappen under.
+                        </p>
+                        </div>
+                    </div>
+                    </Typography>
+                    <br/>
                 </Typography>
                 <div className="center-textbox">
                     <div className="text-box-container">
-                        Last ned script og dokumentasjon for førstegangsoppsett. 
+                        Last ned eller klon ned repoet fra Github.
                         Det er IT-funksjonen i hver enkelt fylkeskommune som står for oppsettet i samarbeid med Vestfold og Telemark fylkeskommune.  
                         Oppsettet gjør det mulig for hver enkelt fylkeskommune å selv administrere hvem som gis tilgang til 
                         teamene som ligger på vår felles samarbeidsarena.
-                        For å laste ned script og dokumentasjon trykker du på knappen nedenfor.
                     </div>
                 </div>
 
-                <div className="button-style"> 
+                {/* <div className="button-style"> 
                     <Button variant="contained" href={samhandlingfil} download>
                         <DownloadIcon/>
                         Last ned fil
                     </Button>
-                </div>
-
-                <Typography>
-                    <h4>Dokumentasjon</h4>
-                </Typography>
-                <div className="center-textbox">
-                    <div className="text-box-container">
-                    Fra og med 31.12.2022 vil basic auth som blir bruk i dagens løsning avvikles, dette betyr at det må gjøres en jobb i hver enkelt fylkeskommune for å gå over til den nye løsningen.
-                    Dokumentasjon og en illustrativ guide på hvordan dette gjøres kan du navigere til Vestfold og Telemark fylkeskommune sin github ved å trykke på knappen under.
-                    </div>
-                </div>
+                </div> */}
+                <br/>
                 <div className="button-style">
                     <Button variant="contained" 
                     href="https://github.com/vtfk/samhandling-invitescript"
