@@ -8,7 +8,7 @@ import DialogTitle from "@material-ui/core/DialogTitle";
 import {  Typography } from "@mui/material";
 
 
-export default function ScrollDialog( ) {
+export default function ScrollDialog() {
   const [open, setOpen] = React.useState(false);
   const [scroll, setScroll] = React.useState("paper");
 
