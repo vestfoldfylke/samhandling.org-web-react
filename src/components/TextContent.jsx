@@ -1,7 +1,5 @@
-import { Container, Typography, Button, Box } from "@mui/material";
+import { Container, Typography, Button } from "@mui/material";
 import React from "react";
-import samhandlingfil from '../downloads/Samhandling-Partner.zip'
-import DownloadIcon from '@mui/icons-material/Download';
 import LinkIcon from '@mui/icons-material/Link';
 
 
