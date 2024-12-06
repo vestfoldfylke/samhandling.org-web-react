@@ -27,12 +27,12 @@ function Footer() {
                     style={ {color: 'white'} } />
                     <WhiteTextTypography 
                     paddingLeft={2} 
-                    paddingRight={2}>Vertsfylke er Vestfold og Telemark fylkeskommune </WhiteTextTypography>
+                    paddingRight={2}>Vertsfylke er Vestfold fylkeskommune </WhiteTextTypography>
                     <ContactMailIcon 
                     sx={{ display: { xs: 'none', sm: 'block' } }} 
                     style={ {color: 'white'} } />
                     <WhiteTextTypography 
-                    paddingLeft={2}> Kontakt: <a href="mailto:servicedesk@vtfk.no"> servicedesk@vtfk.no </a></WhiteTextTypography>
+                    paddingLeft={2}> Kontakt: <a href="mailto:servicedesk@vestfoldfylke.no"> servicedesk@vestfoldfylke.no </a></WhiteTextTypography>
                 </Grid>
             </Container>
         </div>
