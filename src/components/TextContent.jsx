@@ -65,7 +65,7 @@ function TextContent() {
                 <br/>
                 <div className="button-style">
                     <Button variant="contained" 
-                    href="https://github.com/vtfk/samhandling-invitescript"
+                    href="https://github.com/vestfoldfylke/samhandling-invitescript"
                     >
                     <LinkIcon/> 
                     Link til Github 
