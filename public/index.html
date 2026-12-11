@@ -1,19 +1,221 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="no">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
-    <meta
-      name="description"
-      content="Samhandling.org"
-    />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <meta name="description" content="Samhandling.org" />
+    <link rel="icon" href="favicon.ico" />
     <title>Samhandling.org</title>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+        font-size: 1rem;
+        line-height: 1.5;
+        letter-spacing: 0.00938em;
+        color: rgba(0, 0, 0, 0.87);
+        text-align: center;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        overflow-x: hidden;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 16px;
+      }
+
+      .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 1100;
+        display: flex;
+        align-items: center;
+        min-height: 64px;
+        padding: 0 16px;
+        background: #1976d2;
+        color: #fff;
+        box-shadow: 0 2px 4px -1px rgba(0, 0, 0, 0.2), 0 4px 5px 0 rgba(0, 0, 0, 0.14), 0 1px 10px 0 rgba(0, 0, 0, 0.12);
+      }
+
+      .navbar-title {
+        margin: 0;
+        font-size: 1.25rem;
+        font-weight: 500;
+        line-height: 1.6;
+        letter-spacing: 0.0075em;
+      }
+
+      .image-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 10vh;
+        padding: 0 1rem;
+      }
+
+      .image-container img {
+        width: 100%;
+        height: auto;
+      }
+
+      hr {
+        margin: 0;
+        border: 0;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+      }
+
+      .text-container {
+        padding: 5vh;
+        margin-bottom: 5vh;
+      }
+
+      .center-textbox {
+        display: flex;
+        justify-content: center;
+      }
+
+      .text-box {
+        width: 70vh;
+        max-width: 100%;
+        text-align: left;
+      }
+
+      .text-box p { margin: 0; }
+
+      .warning { color: red; }
+
+      .button-row { padding: 2vh; }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        padding: 6px 16px;
+        border-radius: 4px;
+        background: #1976d2;
+        color: #fff;
+        font-size: 0.875rem;
+        font-weight: 500;
+        line-height: 1.75;
+        letter-spacing: 0.02857em;
+        text-transform: uppercase;
+        text-decoration: none;
+        box-shadow: 0 3px 1px -2px rgba(0, 0, 0, 0.2), 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 1px 5px 0 rgba(0, 0, 0, 0.12);
+        transition: background-color 250ms, box-shadow 250ms;
+      }
+
+      .button:hover,
+      .button:focus-visible {
+        background: #1565c0;
+        box-shadow: 0 2px 4px -1px rgba(0, 0, 0, 0.2), 0 4px 5px 0 rgba(0, 0, 0, 0.14), 0 1px 10px 0 rgba(0, 0, 0, 0.12);
+      }
+
+      .icon {
+        width: 1.5rem;
+        height: 1.5rem;
+        flex-shrink: 0;
+        fill: currentColor;
+      }
+
+      footer {
+        min-height: 15vh;
+        padding: 8vh 0 1vh;
+        background: rgb(73, 140, 240);
+        color: #fff;
+      }
+
+      .footer-items {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 0 16px;
+      }
+
+      .footer-items a { color: #fff; }
+
+      @media (max-width: 656px) {
+        .navbar { min-height: 56px; }
+        .image-container { display: none; }
+        .text-container { padding-top: calc(56px + 5vh); }
+        footer { padding: 4vh 1vh; }
+        footer .icon { display: none; }
+      }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <header class="navbar">
+      <h1 class="navbar-title">Samhandling.org</h1>
+    </header>
+
+    <main>
+      <div class="container image-container">
+        <img src="fylkesvapen.png" alt="Fylkesvåpen" width="1382" height="465" />
+      </div>
+
+      <hr />
+
+      <div class="container text-container">
+        <h2>Velkommen til vår fylkeskommunale samarbeidsarena</h2>
+
+        <div class="center-textbox">
+          <div class="text-box">
+            På denne siden finner du blant annet informasjon om tilganger og dokumentasjon på oppsett som er nødvendig for å ta i bruk
+            samarbeidsarenaen som er etablert i Microsoft Teams.
+          </div>
+        </div>
+        <br />
+        Herfra kan du klikke deg videre til Microsoft Teams.
+        <div class="button-row">
+          <a class="button" href="https://teams.microsoft.com/_?tenantId=6040df17-d955-4746-ab23-4ba0356ea02e#">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg>
+            Link til Teams
+          </a>
+        </div>
+        Mangler du tilgang? Da kan du kontakte IT-funksjonen i din i egen fylkeskommune.
+
+        <h4>For IT-funksjonen i fylkeskommunen</h4>
+
+        <div class="center-textbox">
+          <div class="text-box">
+            <p>
+              <span class="warning">MERK: </span>Fra og med 1.1.2023 vil basic auth som blir brukt i dagens løsning avvikles, dette betyr at det må gjøres en jobb i hver enkelt fylkeskommune for å gå over til den nye løsningen.
+              Dokumentasjon og en illustrativ guide på hvordan dette gjøres kan du se ved å navigere til Vestfold fylkeskommune sin github ved å trykke på knappen under.
+            </p>
+          </div>
+        </div>
+        <br />
+        <div class="center-textbox">
+          <div class="text-box">
+            Last ned eller klon ned repoet fra Github.
+            Det er IT-funksjonen i hver enkelt fylkeskommune som står for oppsettet i samarbeid med Vestfold fylkeskommune.
+            Oppsettet gjør det mulig for hver enkelt fylkeskommune å selv administrere hvem som gis tilgang til
+            teamene som ligger på vår felles samarbeidsarena.
+          </div>
+        </div>
+        <div class="button-row">
+          <a class="button" href="https://github.com/vestfoldfylke/samhandling-invitescript">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg>
+            Link til Github
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container footer-items">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+        <span>Vertsfylke er Vestfold fylkeskommune</span>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8V7l-3 2-3-2v1l3 2 3-2zm1-5H2C.9 3 0 3.9 0 5v14c0 1.1.9 2 2 2h20c1.1 0 1.99-.9 1.99-2L24 5c0-1.1-.9-2-2-2zM8 6c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm6 12H2v-1c0-2 4-3.1 6-3.1s6 1.1 6 3.1v1zm8-6h-8V6h8v6z"/></svg>
+        <span>Kontakt: <a href="mailto:servicedesk@vestfoldfylke.no">servicedesk@vestfoldfylke.no</a></span>
+      </div>
+    </footer>
   </body>
 </html>
