@@ -4,3 +4,7 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly" # Options: daily, weekly, monthly
+    ignore:
+      # Updates ship on the v1 branch, not tags; the only v1 tag is an old preview commit.
+      # Update manually: git ls-remote https://github.com/Azure/static-web-apps-deploy.git refs/heads/v1
+      - dependency-name: "Azure/static-web-apps-deploy"
